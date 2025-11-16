@@ -1,0 +1,1 @@
+{"flutter":{"platforms":{"android":{"default":{"projectId":"sso-poc-000","appId":"1:973711234564:android:d075bbc7068083fdeb0751","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"sso-poc-000","configurations":{"android":"1:973711234564:android:d075bbc7068083fdeb0751","ios":"1:973711234564:ios:eb6959db649aba4deb0751"}}}}}}
